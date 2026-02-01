@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>مسابقة ألومبياد الرياضيات</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; padding: 40px; background-color: #f4f4f4; }
+        .container { max-width: 800px; margin: auto; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        h1 { text-align: center; color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; }
+        .question { margin-bottom: 20px; padding: 15px; border-bottom: 1px solid #eee; }
+        .question-text { font-weight: bold; font-size: 1.1em; color: #2980b9; }
+        .options { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px; }
+        .option { background: #f9f9f9; padding: 10px; border: 1px solid #ddd; border-radius: 5px; }
+        .footer { margin-top: 30px; text-align: center; font-size: 0.9em; color: #7f8c8d; }
+        @media print { .no-print { display: none; } body { background: white; } .container { box-shadow: none; border: none; } }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📝 اختبار مهارات الرياضيات الأساسية</h1>
+        
+        <div class="question">
+            <div class="question-text">س1: ما ناتج العملية التالية: -15 + (-8)؟</div>
+            <div class="options">
+                <div class="option">أ) -23</div>
+                <div class="option">ب) 23</div>
+                <div class="option">ج) -7</div>
+                <div class="option">د) 7</div>
+            </div>
+        </div>
+
+        <div class="question">
+            <div class="question-text">س2: أوجد قيمة المقدار: 12 - (-5)؟</div>
+            <div class="options">
+                <div class="option">أ) 7</div>
+                <div class="option">ب) 17</div>
+                <div class="option">ج) -17</div>
+                <div class="option">د) -7</div>
+            </div>
+        </div>
+
+        <div class="question">
+            <div class="question-text">س3: ناتج ضرب الأعداد: 4 × 25 × 7 هو:</div>
+            <div class="options">
+                <div class="option">أ) 700</div>
+                <div class="option">ب) 600</div>
+                <div class="option">ج) 100</div>
+                <div class="option">د) 1400</div>
+            </div>
+        </div>
+
+        <div class="question">
+            <div class="question-text">س4: ناتج قسمة: -48 ÷ 6 هو:</div>
+            <div class="options">
+                <div class="option">أ) 8</div>
+                <div class="option">ب) -8</div>
+                <div class="option">ج) -7</div>
+                <div class="option">د) -42</div>
+            </div>
+        </div>
+
+        <div class="question">
+            <div class="question-text">س5: قيمة التعبير: 10 + 2 × 5 تساوي:</div>
+            <div class="options">
+                <div class="option">أ) 60</div>
+                <div class="option">ب) 20</div>
+                <div class="option">ج) 25</div>
+                <div class="option">د) 17</div>
+            </div>
+        </div>
+
+        <div class="question">
+            <div class="question-text">س6: باستخدام خاصية التوزيع، ناتج 3 × (10 + 4) هو:</div>
+            <div class="options">
+                <div class="option">أ) 34</div>
+                <div class="option">ب) 42</div>
+                <div class="option">ج) 17</div>
+                <div class="option">د) 30</div>
+            </div>
+        </div>
+
+        <div class="question">
+            <div class="question-text">س7: أي مما يلي يمثل الخاصية التجميعية؟</div>
+            <div class="options">
+                <div class="option">أ) a + b = b + a</div>
+                <div class="option">ب) a(b+c) = ab+ac</div>
+                <div class="option">ج) (a+b)+c = a+(b+c)</div>
+                <div class="option">د) a × 1 = a</div>
+            </div>
+        </div>
+
+        <div class="question">
+            <div class="question-text">س8: ناتج العملية: (20 ÷ 4) + 3² - 1 هو:</div>
+            <div class="options">
+                <div class="option">أ) 13</div>
+                <div class="option">ب) 10</div>
+                <div class="option">ج) 15</div>
+                <div class="option">د) 12</div>
+            </div>
+        </div>
+
+        <div class="question">
+            <div class="question-text">س9: ناتج -6 × (-2) × (-3) هو:</div>
+            <div class="options">
+                <div class="option">أ) 36</div>
+                <div class="option">ب) -36</div>
+                <div class="option">ج) -11</div>
+                <div class="option">د) 12</div>
+            </div>
+        </div>
+
+        <div class="question">
+            <div class="question-text">س10: ناتج العملية: 100 - 50 ÷ 2 + 5 هو:</div>
+            <div class="options">
+                <div class="option">أ) 30</div>
+                <div class="option">ب) 80</div>
+                <div class="option">ج) 70</div>
+                <div class="option">د) 55</div>
+            </div>
+        </div>
+
+        <div class="no-print" style="text-align: center; margin-top: 20px;">
+            <button onclick="window.print()" style="padding: 10px 20px; cursor: pointer; background: #3498db; color: white; border: none; border-radius: 5px;">طباعة أو حفظ كـ PDF</button>
+        </div>
+        
+        <div class="footer">مفتاح الحل: 1-أ، 2-ب، 3-أ، 4-ب، 5-ب، 6-ب، 7-ج، 8-أ، 9-ب، 10-ب</div>
+    </div>
+</body>
+</html>
